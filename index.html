@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הבחירות המיוחדות לראשות העיר נתניה - ינואר 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Heebo', sans-serif;
+            background-color: #f8fafc;
+        }
+
+        .hero-pattern {
+            background-color: #1e3a8a;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%233b82f6' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .candidate-card {
+            transition: all 0.3s ease;
+        }
+
+        .candidate-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+
+        .tab-active {
+            border-bottom: 3px solid #f97316;
+            color: #1e3a8a;
+            font-weight: 700;
+        }
+
+        .tab-inactive {
+            color: #64748b;
+        }
+
+        .tab-inactive:hover {
+            color: #1e3a8a;
+        }
+    </style>
+</head>
+
+<body class="text-slate-800">
+
+    <header class="hero-pattern text-white pb-12 pt-8 px-4 shadow-lg">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="inline-block bg-orange-500 text-xs font-bold px-3 py-1 rounded-full mb-4">יום הבוחר: 20.01.2026
+            </div>
+            <h1 class="text-4xl md:text-6xl font-black mb-4 tracking-tight">הקרב על נתניה</h1>
+            <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto font-light leading-relaxed">
+                בחירות מיוחדות לראשות העיר | ללא יום שבתון | 4 מועמדים | הכרעה אחת
+            </p>
+
+            <div
+                class="mt-8 bg-white/10 backdrop-blur-md border border-white/20 rounded-xl p-4 max-w-2xl mx-auto flex items-center justify-center gap-4">
+                <i data-lucide="clock" class="w-8 h-8 text-orange-400"></i>
+                <div class="text-right">
+                    <p class="font-bold">שימו לב: אין יום שבתון!</p>
+                    <p class="text-sm text-blue-100">הקלפיות פתוחות 07:00-22:00. מומלץ להצביע מוקדם בבוקר.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 -mt-8 relative z-10 space-y-12 pb-20">
+
+        <section>
+            <h2 class="text-3xl font-bold text-slate-800 mb-6 flex items-center gap-2">
+                <span
+                    class="bg-blue-900 text-white w-8 h-8 rounded-lg flex items-center justify-center text-lg">1</span>
+                המועמדים
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="candidate-card bg-white rounded-xl shadow-md overflow-hidden border-t-4 border-purple-600">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold">טלי מולנר</h3>
+                            <span class="bg-purple-100 text-purple-700 text-xs font-bold px-2 py-1 rounded">פעימה
+                                חדשה</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mb-4 font-bold">סגנית ומ"מ ראש העיר</p>
+                        <ul class="text-sm space-y-2 mb-4 text-slate-600">
+                            <li class="flex gap-2"><i data-lucide="shield" class="w-4 h-4 text-purple-500"></i> ביטחון:
+                                מצלמות ואכיפה טכנולוגית</li>
+                            <li class="flex gap-2"><i data-lucide="flag" class="w-4 h-4 text-purple-500"></i> דגל
+                                הליברליזם והחילוניות</li>
+                        </ul>
+                        <div class="mt-4 pt-4 border-t border-slate-100 text-xs text-slate-500">
+                            "המשכיות מורשת פיירברג בקו ישיר"
+                        </div>
+                    </div>
+                </div>
+
+                <div class="candidate-card bg-white rounded-xl shadow-md overflow-hidden border-t-4 border-blue-600">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold">יוסף (יוסי) ביטון</h3>
+                            <span class="bg-blue-100 text-blue-700 text-xs font-bold px-2 py-1 rounded">אהבת
+                                ישראל</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mb-4 font-bold">חבר מועצה (כספים, דת)</p>
+                        <ul class="text-sm space-y-2 mb-4 text-slate-600">
+                            <li class="flex gap-2"><i data-lucide="users" class="w-4 h-4 text-blue-500"></i> רווחה,
+                                שכונות ומסורת</li>
+                            <li class="flex gap-2"><i data-lucide="book-open" class="w-4 h-4 text-blue-500"></i> חיזוק
+                                החינוך הבלתי פורמלי</li>
+                        </ul>
+                        <div class="mt-4 pt-4 border-t border-slate-100 text-xs text-slate-500">
+                            "הקול החברתי-מסורתי של השכונות"
+                        </div>
+                    </div>
+                </div>
+
+                <div class="candidate-card bg-white rounded-xl shadow-md overflow-hidden border-t-4 border-green-600">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold">אבי סלמה</h3>
+                            <span class="bg-green-100 text-green-700 text-xs font-bold px-2 py-1 rounded">דרך
+                                חדשה</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mb-4 font-bold">יו"ר ועדת ביקורת</p>
+                        <ul class="text-sm space-y-2 mb-4 text-slate-600">
+                            <li class="flex gap-2"><i data-lucide="trending-up" class="w-4 h-4 text-green-500"></i>
+                                התייעלות וניקוי אורוות</li>
+                            <li class="flex gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-green-500"></i> הקלה
+                                בארנונה לעסקים</li>
+                        </ul>
+                        <div class="mt-4 pt-4 border-t border-slate-100 text-xs text-slate-500">
+                            "הרפורמטור הכלכלי והניהולי"
+                        </div>
+                    </div>
+                </div>
+
+                <div class="candidate-card bg-white rounded-xl shadow-md overflow-hidden border-t-4 border-slate-400">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold">עמוס מכלוף</h3>
+                            <span class="bg-slate-100 text-slate-700 text-xs font-bold px-2 py-1 rounded">עצמאי</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mb-4 font-bold">מועמד "חוץ-ממסדי"</p>
+                        <ul class="text-sm space-y-2 mb-4 text-slate-600">
+                            <li class="flex gap-2"><i data-lucide="alert-circle" class="w-4 h-4 text-slate-500"></i> ללא
+                                ניסיון מוניציפלי בולט</li>
+                            <li class="flex gap-2"><i data-lucide="refresh-cw" class="w-4 h-4 text-slate-500"></i>
+                                אלטרנטיבה למערכת הקיימת</li>
+                        </ul>
+                        <div class="mt-4 pt-4 border-t border-slate-100 text-xs text-slate-500">
+                            "הנעלם הגדול / דף חלק"
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-2xl shadow-xl overflow-hidden">
+            <div class="bg-slate-50 border-b border-slate-200 p-6">
+                <h2 class="text-2xl font-bold text-slate-800 flex items-center gap-2 mb-4">
+                    <span
+                        class="bg-blue-900 text-white w-8 h-8 rounded-lg flex items-center justify-center text-lg">2</span>
+                    השוואת עמדות
+                </h2>
+                <div class="flex flex-wrap gap-4 border-b border-slate-300">
+                    <button onclick="setTab('security')" id="tab-security"
+                        class="tab-active px-6 py-3 text-lg transition-colors">ביטחון אישי</button>
+                    <button onclick="setTab('religion')" id="tab-religion"
+                        class="tab-inactive px-6 py-3 text-lg transition-colors">דת ומדינה</button>
+                    <button onclick="setTab('economy')" id="tab-economy"
+                        class="tab-inactive px-6 py-3 text-lg transition-colors">כלכלה ופיתוח</button>
+                </div>
+            </div>
+
+            <div class="p-6 md:p-10 bg-white min-h-[300px]">
+                <div id="content-security" class="grid md:grid-cols-3 gap-8">
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-purple-700 text-lg">טלי מולנר</h4>
+                        <div class="bg-purple-50 p-4 rounded-lg text-sm text-slate-700 leading-relaxed">
+                            <strong>ריכוזיות וטכנולוגיה:</strong> המשך פריסת מצלמות ("מוקד רואה"), הפעלת כיתות כוננות
+                            ושיתוף פעולה הדוק עם המשטרה. גישת "אפס סובלנות".
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-blue-700 text-lg">יוסף ביטון</h4>
+                        <div class="bg-blue-50 p-4 rounded-lg text-sm text-slate-700 leading-relaxed">
+                            <strong>מניעה וקהילה:</strong> ביטחון דרך חינוך ורווחה. "השוטר הקהילתי", נוכחות ליד מוסדות
+                            חינוך ובתי כנסת. טיפול בנוער בסיכון למניעת פשיעה.
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-green-700 text-lg">אבי סלמה</h4>
+                        <div class="bg-green-50 p-4 rounded-lg text-sm text-slate-700 leading-relaxed">
+                            <strong>יעילות ותפוקה:</strong> בחינה כלכלית של אגרת השמירה. מאבק בפשיעה דרך רישוי עסקים
+                            ומניעת פרוטקשן. התייעלות המוקד העירוני.
+                        </div>
+                    </div>
+                </div>
+
+                <div id="content-religion" class="hidden grid md:grid-cols-3 gap-8">
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-purple-700 text-lg">טלי מולנר</h4>
+                        <div class="bg-purple-50 p-4 rounded-lg text-sm text-slate-700 leading-relaxed">
+                            <strong>המחנה הליברלי:</strong> מחזיקה בתיקי מעמד האישה והלהט"ב. תפעל לנתניה חילונית, פתוחה
+                            ומערבית. תמיכה באירועי תרבות בשבת.
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-blue-700 text-lg">יוסף ביטון</h4>
+                        <div class="bg-blue-50 p-4 rounded-lg text-sm text-slate-700 leading-relaxed">
+                            <strong>המחנה השמרני:</strong> מגן האינטרס הדתי. הקצאת קרקעות לבתי כנסת ושמירת צביון השבת.
+                            עוגן לציבור המסורתי מול "רוחות הקידמה".
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-green-700 text-lg">אבי סלמה</h4>
+                        <div class="bg-green-50 p-4 rounded-lg text-sm text-slate-700 leading-relaxed">
+                            <strong>דרך האמצע:</strong> מנסה להימנע ממלחמת תרבות ("גשר"). יתמקד בנושאים אזרחיים, אך
+                            יידרש לפשרות קואליציוניות עם החרדים.
+                        </div>
+                    </div>
+                </div>
+
+                <div id="content-economy" class="hidden grid md:grid-cols-3 gap-8">
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-purple-700 text-lg">טלי מולנר</h4>
+                        <div class="bg-purple-50 p-4 rounded-lg text-sm text-slate-700 leading-relaxed">
+                            <strong>פיתוח מואץ:</strong> המשכיות מדיניות פיירברג. בניית אזורי תעסוקה, משיכת חברות גדולות
+                            וחיזוק המותג "הריביירה של ישראל".
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-blue-700 text-lg">יוסף ביטון</h4>
+                        <div class="bg-blue-50 p-4 rounded-lg text-sm text-slate-700 leading-relaxed">
+                            <strong>כלכלה חברתית:</strong> הגדלת העוגה כדי לחלק לשכונות, רווחה וחינוך. תיעדוף משאבים
+                            לאוכלוסיות מוחלשות.
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <h4 class="font-bold text-green-700 text-lg">אבי סלמה</h4>
+                        <div class="bg-green-50 p-4 rounded-lg text-sm text-slate-700 leading-relaxed">
+                            <strong>עסקים קטנים והתייעלות:</strong> הקלה בבירוקרטיה ובארנונה לעסקים. תוכנית אגרסיבית
+                            לחיסכון בהוצאות העירייה ("התמורה לאגרה").
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gradient-to-br from-slate-900 to-blue-900 rounded-2xl shadow-xl p-8 text-white">
+            <h2 class="text-2xl font-bold mb-6 flex items-center gap-2">
+                <span
+                    class="bg-orange-500 text-white w-8 h-8 rounded-lg flex items-center justify-center text-lg">3</span>
+                במי לבחור? (מטריצת הבוחר)
+            </h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white/10 backdrop-blur border border-white/20 p-6 rounded-xl hover:bg-white/20 transition cursor-pointer group"
+                    onclick="highlight('molner')">
+                    <h3 class="font-bold text-lg mb-2 text-purple-300 group-hover:text-purple-200">החילוני הליברלי</h3>
+                    <p class="text-sm opacity-80 mb-4">"אני מודאג מהתחרדות העיר, רוצה זכויות לקהילה הגאה, ומרוצה מהמצב
+                        הביטחוני והפיתוח הנוכחי."</p>
+                    <div class="font-bold text-orange-400 text-sm hidden" id="res-molner">⬅ ההמלצה: טלי מולנר</div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur border border-white/20 p-6 rounded-xl hover:bg-white/20 transition cursor-pointer group"
+                    onclick="highlight('biton')">
+                    <h3 class="font-bold text-lg mb-2 text-blue-300 group-hover:text-blue-200">המסורתי החברתי</h3>
+                    <p class="text-sm opacity-80 mb-4">"המסורת חשובה לי, אני מרגיש שהפיתוח פסח על השכונות, ואני מאמין
+                        בחינוך לפני אכיפה."</p>
+                    <div class="font-bold text-orange-400 text-sm hidden" id="res-biton">⬅ ההמלצה: יוסף ביטון</div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur border border-white/20 p-6 rounded-xl hover:bg-white/20 transition cursor-pointer group"
+                    onclick="highlight('slama')">
+                    <h3 class="font-bold text-lg mb-2 text-green-300 group-hover:text-green-200">הפרגמטי הכלכלי</h3>
+                    <p class="text-sm opacity-80 mb-4">"נמאס לי מבירוקרטיה, הארנונה יקרה לי, ואני רוצה מנהל שינקה את
+                        העירייה ויעבוד יעיל."</p>
+                    <div class="font-bold text-orange-400 text-sm hidden" id="res-slama">⬅ ההמלצה: אבי סלמה</div>
+                </div>
+            </div>
+            <div class="mt-6 text-center text-sm opacity-60">
+                * עמוס מכלוף מתאים למי שמחפש "דף חלק" לחלוטין ומחאה נגד המערכת כולה.
+            </div>
+        </section>
+
+        <footer class="text-center text-slate-500 text-sm pt-8 border-t border-slate-200">
+            <p class="mb-2"><strong>מידע לוגיסטי:</strong> סיבוב ראשון: 20.01.2026 | סיבוב שני (במידת הצורך): 03.02.2026
+            </p>
+            <p>הזכות לבחור ניתנת למי שהיה רשום בפנקס הבוחרים נכון ל-04.12.2025.</p>
+        </footer>
+
+    </main>
+
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+
+        function setTab(tabName) {
+            // Hide all contents
+            document.getElementById('content-security').classList.add('hidden');
+            document.getElementById('content-religion').classList.add('hidden');
+            document.getElementById('content-economy').classList.add('hidden');
+
+            // Deactivate all tabs
+            ['security', 'religion', 'economy'].forEach(t => {
+                const el = document.getElementById('tab-' + t);
+                el.classList.remove('tab-active');
+                el.classList.add('tab-inactive');
+            });
+
+            // Activate selected
+            document.getElementById('content-' + tabName).classList.remove('hidden');
+            const activeBtn = document.getElementById('tab-' + tabName);
+            activeBtn.classList.add('tab-active');
+            activeBtn.classList.remove('tab-inactive');
+        }
+
+        function highlight(candidate) {
+            // Reset all
+            document.getElementById('res-molner').classList.add('hidden');
+            document.getElementById('res-biton').classList.add('hidden');
+            document.getElementById('res-slama').classList.add('hidden');
+
+            // Show selected
+            document.getElementById('res-' + candidate).classList.remove('hidden');
+        }
+    </script>
+</body>
+
+</html>
